@@ -1,0 +1,263 @@
+ANNEE,ANALYSE,SEXE,CATEGORIE,NB_OCR,POURCENTAGE_OPENCLASSROOMS,POURCENTAGE_FRANCE,ECART_POURCENTAGES
+2022,AGE,Ensemble,20-24 ans,21,1.24,7.58,-6.35
+2022,AGE,Ensemble,25-29 ans,250,14.74,7.27,7.47
+2022,AGE,Ensemble,30-34 ans,460,27.12,7.90,19.22
+2022,AGE,Ensemble,35-39 ans,336,19.81,8.13,11.68
+2022,AGE,Ensemble,40-44 ans,268,15.80,8.30,7.50
+2022,AGE,Ensemble,45-49 ans,149,8.79,8.13,0.66
+2022,AGE,Ensemble,50-54 ans,106,6.25,8.67,-2.42
+2022,AGE,Ensemble,55-59 ans,65,3.83,8.55,-4.72
+2022,AGE,Ensemble,60 ans ou plus,41,2.42,35.46,-33.04
+2022,AGE,Hommes,20-24 ans,10,1.45,8.11,-6.66
+2022,AGE,Hommes,25-29 ans,96,13.95,7.59,6.36
+2022,AGE,Hommes,30-34 ans,188,27.33,8.13,19.19
+2022,AGE,Hommes,35-39 ans,138,20.06,8.29,11.77
+2022,AGE,Hommes,40-44 ans,101,14.68,8.52,6.16
+2022,AGE,Hommes,45-49 ans,63,9.16,8.44,0.72
+2022,AGE,Hommes,50-54 ans,43,6.25,8.98,-2.73
+2022,AGE,Hommes,55-59 ans,29,4.22,8.78,-4.56
+2022,AGE,Hommes,60 ans ou plus,20,2.91,33.15,-30.24
+2022,AGE,Femmes,20-24 ans,5,1.66,7.10,-5.45
+2022,AGE,Femmes,25-29 ans,30,9.93,6.97,2.96
+2022,AGE,Femmes,30-34 ans,75,24.83,7.69,17.14
+2022,AGE,Femmes,35-39 ans,63,20.86,7.98,12.88
+2022,AGE,Femmes,40-44 ans,67,22.19,8.11,14.08
+2022,AGE,Femmes,45-49 ans,31,10.26,7.84,2.42
+2022,AGE,Femmes,50-54 ans,14,4.64,8.39,-3.76
+2022,AGE,Femmes,55-59 ans,15,4.97,8.35,-3.38
+2022,AGE,Femmes,60 ans ou plus,2,0.66,37.56,-36.90
+2022,REGION,Ensemble,Auvergne-Rhône-Alpes,171,10.08,11.63,-1.55
+2022,REGION,Ensemble,Bourgogne-Franche-Comté,27,1.59,4.05,-2.46
+2022,REGION,Ensemble,Bretagne,46,2.71,4.96,-2.25
+2022,REGION,Ensemble,Centre-Val-de-Loire,36,2.12,3.70,-1.57
+2022,REGION,Ensemble,DROM,14,0.83,2.84,-2.01
+2022,REGION,Ensemble,Grand Est,95,5.60,8.01,-2.41
+2022,REGION,Ensemble,Hauts-de-France,113,6.66,8.36,-1.69
+2022,REGION,Ensemble,Normandie,35,2.06,4.77,-2.71
+2022,REGION,Ensemble,Nouvelle-Aquitaine,117,6.90,9.02,-2.12
+2022,REGION,Ensemble,Occitanie,115,6.78,8.89,-2.11
+2022,REGION,Ensemble,Pays de la Loire,65,3.83,5.52,-1.68
+2022,REGION,Ensemble,Provence-Alpes-Côte d'Azur,100,5.90,7.57,-1.67
+2022,REGION,Ensemble,Île-de-France,762,44.93,17.34,27.59
+2022,REGION,Hommes,Auvergne-Rhône-Alpes,66,9.59,11.73,-2.14
+2022,REGION,Hommes,Bourgogne-Franche-Comté,15,2.18,4.10,-1.92
+2022,REGION,Hommes,Bretagne,20,2.91,5.00,-2.09
+2022,REGION,Hommes,Centre-Val-de-Loire,19,2.76,3.71,-0.94
+2022,REGION,Hommes,DROM,9,1.31,2.72,-1.41
+2022,REGION,Hommes,Grand Est,43,6.25,8.10,-1.85
+2022,REGION,Hommes,Hauts-de-France,45,6.54,8.37,-1.83
+2022,REGION,Hommes,Normandie,18,2.62,4.77,-2.16
+2022,REGION,Hommes,Nouvelle-Aquitaine,53,7.70,9.00,-1.29
+2022,REGION,Hommes,Occitanie,50,7.27,8.89,-1.63
+2022,REGION,Hommes,Pays de la Loire,24,3.49,5.58,-2.09
+2022,REGION,Hommes,Provence-Alpes-Côte d'Azur,45,6.54,7.47,-0.92
+2022,REGION,Hommes,Île-de-France,281,40.84,17.33,23.51
+2022,REGION,Femmes,Auvergne-Rhône-Alpes,31,10.26,11.54,-1.27
+2022,REGION,Femmes,Bourgogne-Franche-Comté,5,1.66,4.01,-2.35
+2022,REGION,Femmes,Bretagne,7,2.32,4.92,-2.61
+2022,REGION,Femmes,Centre-Val-de-Loire,4,1.32,3.69,-2.36
+2022,REGION,Femmes,DROM,3,0.99,2.94,-1.95
+2022,REGION,Femmes,Grand Est,13,4.30,7.93,-3.62
+2022,REGION,Femmes,Hauts-de-France,26,8.61,8.35,0.26
+2022,REGION,Femmes,Normandie,4,1.32,4.77,-3.44
+2022,REGION,Femmes,Nouvelle-Aquitaine,19,6.29,9.03,-2.74
+2022,REGION,Femmes,Occitanie,18,5.96,8.88,-2.92
+2022,REGION,Femmes,Pays de la Loire,12,3.97,5.46,-1.49
+2022,REGION,Femmes,Provence-Alpes-Côte d'Azur,14,4.64,7.66,-3.03
+2022,REGION,Femmes,Île-de-France,146,48.34,17.35,31.00
+2023,AGE,Ensemble,20-24 ans,28,2.43,7.58,-5.15
+2023,AGE,Ensemble,25-29 ans,247,21.48,7.27,14.21
+2023,AGE,Ensemble,30-34 ans,317,27.57,7.90,19.66
+2023,AGE,Ensemble,35-39 ans,193,16.78,8.13,8.65
+2023,AGE,Ensemble,40-44 ans,149,12.96,8.30,4.65
+2023,AGE,Ensemble,45-49 ans,95,8.26,8.13,0.13
+2023,AGE,Ensemble,50-54 ans,66,5.74,8.67,-2.93
+2023,AGE,Ensemble,55-59 ans,37,3.22,8.55,-5.34
+2023,AGE,Ensemble,60 ans ou plus,18,1.57,35.46,-33.89
+2023,AGE,Hommes,20-24 ans,17,3.31,8.11,-4.80
+2023,AGE,Hommes,25-29 ans,122,23.78,7.59,16.19
+2023,AGE,Hommes,30-34 ans,137,26.71,8.13,18.57
+2023,AGE,Hommes,35-39 ans,77,15.01,8.29,6.72
+2023,AGE,Hommes,40-44 ans,61,11.89,8.52,3.37
+2023,AGE,Hommes,45-49 ans,44,8.58,8.44,0.14
+2023,AGE,Hommes,50-54 ans,26,5.07,8.98,-3.91
+2023,AGE,Hommes,55-59 ans,17,3.31,8.78,-5.47
+2023,AGE,Hommes,60 ans ou plus,12,2.34,33.15,-30.81
+2023,AGE,Femmes,20-24 ans,5,2.02,7.10,-5.08
+2023,AGE,Femmes,25-29 ans,39,15.79,6.97,8.82
+2023,AGE,Femmes,30-34 ans,85,34.41,7.69,26.72
+2023,AGE,Femmes,35-39 ans,46,18.62,7.98,10.64
+2023,AGE,Femmes,40-44 ans,33,13.36,8.11,5.25
+2023,AGE,Femmes,45-49 ans,23,9.31,7.84,1.47
+2023,AGE,Femmes,50-54 ans,12,4.86,8.39,-3.53
+2023,AGE,Femmes,55-59 ans,4,1.62,8.35,-6.73
+2023,REGION,Ensemble,Auvergne-Rhône-Alpes,84,7.30,11.63,-4.33
+2023,REGION,Ensemble,Bourgogne-Franche-Comté,17,1.48,4.05,-2.57
+2023,REGION,Ensemble,Bretagne,33,2.87,4.96,-2.09
+2023,REGION,Ensemble,Centre-Val-de-Loire,25,2.17,3.70,-1.52
+2023,REGION,Ensemble,DROM,7,0.61,2.84,-2.23
+2023,REGION,Ensemble,Grand Est,49,4.26,8.01,-3.75
+2023,REGION,Ensemble,Hauts-de-France,69,6.00,8.36,-2.36
+2023,REGION,Ensemble,Normandie,33,2.87,4.77,-1.90
+2023,REGION,Ensemble,Nouvelle-Aquitaine,63,5.48,9.02,-3.54
+2023,REGION,Ensemble,Occitanie,47,4.09,8.89,-4.80
+2023,REGION,Ensemble,Pays de la Loire,39,3.39,5.52,-2.12
+2023,REGION,Ensemble,Provence-Alpes-Côte d'Azur,62,5.39,7.57,-2.18
+2023,REGION,Ensemble,Île-de-France,622,54.09,17.34,36.75
+2023,REGION,Hommes,Auvergne-Rhône-Alpes,39,7.60,11.73,-4.13
+2023,REGION,Hommes,Bourgogne-Franche-Comté,12,2.34,4.10,-1.76
+2023,REGION,Hommes,Bretagne,9,1.75,5.00,-3.24
+2023,REGION,Hommes,Centre-Val-de-Loire,15,2.92,3.71,-0.78
+2023,REGION,Hommes,DROM,2,0.39,2.72,-2.33
+2023,REGION,Hommes,Grand Est,26,5.07,8.10,-3.03
+2023,REGION,Hommes,Hauts-de-France,32,6.24,8.37,-2.13
+2023,REGION,Hommes,Normandie,14,2.73,4.77,-2.04
+2023,REGION,Hommes,Nouvelle-Aquitaine,28,5.46,9.00,-3.54
+2023,REGION,Hommes,Occitanie,20,3.90,8.89,-5.00
+2023,REGION,Hommes,Pays de la Loire,20,3.90,5.58,-1.68
+2023,REGION,Hommes,Provence-Alpes-Côte d'Azur,33,6.43,7.47,-1.03
+2023,REGION,Hommes,Île-de-France,263,51.27,17.33,33.93
+2023,REGION,Femmes,Auvergne-Rhône-Alpes,15,6.07,11.54,-5.46
+2023,REGION,Femmes,Bourgogne-Franche-Comté,3,1.21,4.01,-2.80
+2023,REGION,Femmes,Bretagne,4,1.62,4.92,-3.30
+2023,REGION,Femmes,Centre-Val-de-Loire,4,1.62,3.69,-2.07
+2023,REGION,Femmes,DROM,3,1.21,2.94,-1.73
+2023,REGION,Femmes,Grand Est,7,2.83,7.93,-5.09
+2023,REGION,Femmes,Hauts-de-France,18,7.29,8.35,-1.06
+2023,REGION,Femmes,Normandie,9,3.64,4.77,-1.13
+2023,REGION,Femmes,Nouvelle-Aquitaine,14,5.67,9.03,-3.37
+2023,REGION,Femmes,Occitanie,7,2.83,8.88,-6.05
+2023,REGION,Femmes,Pays de la Loire,5,2.02,5.46,-3.44
+2023,REGION,Femmes,Provence-Alpes-Côte d'Azur,10,4.05,7.66,-3.61
+2023,REGION,Femmes,Île-de-France,148,59.92,17.35,42.57
+2024,AGE,Ensemble,20-24 ans,60,7.06,7.58,-0.53
+2024,AGE,Ensemble,25-29 ans,213,25.06,7.27,17.79
+2024,AGE,Ensemble,30-34 ans,187,22.00,7.90,14.10
+2024,AGE,Ensemble,35-39 ans,157,18.47,8.13,10.34
+2024,AGE,Ensemble,40-44 ans,95,11.18,8.30,2.87
+2024,AGE,Ensemble,45-49 ans,70,8.24,8.13,0.11
+2024,AGE,Ensemble,50-54 ans,43,5.06,8.67,-3.61
+2024,AGE,Ensemble,55-59 ans,22,2.59,8.55,-5.97
+2024,AGE,Ensemble,60 ans ou plus,3,0.35,35.46,-35.11
+2024,AGE,Hommes,20-24 ans,50,9.14,8.11,1.03
+2024,AGE,Hommes,25-29 ans,141,25.78,7.59,18.18
+2024,AGE,Hommes,30-34 ans,114,20.84,8.13,12.71
+2024,AGE,Hommes,35-39 ans,92,16.82,8.29,8.53
+2024,AGE,Hommes,40-44 ans,60,10.97,8.52,2.45
+2024,AGE,Hommes,45-49 ans,46,8.41,8.44,-0.03
+2024,AGE,Hommes,50-54 ans,28,5.12,8.98,-3.86
+2024,AGE,Hommes,55-59 ans,13,2.38,8.78,-6.40
+2024,AGE,Hommes,60 ans ou plus,3,0.55,33.15,-32.60
+2024,AGE,Femmes,20-24 ans,9,4.15,7.10,-2.96
+2024,AGE,Femmes,25-29 ans,61,28.11,6.97,21.14
+2024,AGE,Femmes,30-34 ans,54,24.88,7.69,17.19
+2024,AGE,Femmes,35-39 ans,39,17.97,7.98,9.99
+2024,AGE,Femmes,40-44 ans,24,11.06,8.11,2.95
+2024,AGE,Femmes,45-49 ans,17,7.83,7.84,-0.01
+2024,AGE,Femmes,50-54 ans,9,4.15,8.39,-4.24
+2024,AGE,Femmes,55-59 ans,4,1.84,8.35,-6.51
+2024,REGION,Ensemble,Auvergne-Rhône-Alpes,87,10.24,11.63,-1.39
+2024,REGION,Ensemble,Bourgogne-Franche-Comté,15,1.76,4.05,-2.29
+2024,REGION,Ensemble,Bretagne,30,3.53,4.96,-1.43
+2024,REGION,Ensemble,Centre-Val-de-Loire,26,3.06,3.70,-0.64
+2024,REGION,Ensemble,DROM,9,1.06,2.84,-1.78
+2024,REGION,Ensemble,Grand Est,58,6.82,8.01,-1.19
+2024,REGION,Ensemble,Hauts-de-France,58,6.82,8.36,-1.53
+2024,REGION,Ensemble,Normandie,24,2.82,4.77,-1.95
+2024,REGION,Ensemble,Nouvelle-Aquitaine,65,7.65,9.02,-1.37
+2024,REGION,Ensemble,Occitanie,56,6.59,8.89,-2.30
+2024,REGION,Ensemble,Pays de la Loire,27,3.18,5.52,-2.34
+2024,REGION,Ensemble,Provence-Alpes-Côte d'Azur,50,5.88,7.57,-1.69
+2024,REGION,Ensemble,Île-de-France,345,40.59,17.34,23.25
+2024,REGION,Hommes,Auvergne-Rhône-Alpes,66,12.07,11.73,0.33
+2024,REGION,Hommes,Bourgogne-Franche-Comté,14,2.56,4.10,-1.54
+2024,REGION,Hommes,Bretagne,18,3.29,5.00,-1.71
+2024,REGION,Hommes,Centre-Val-de-Loire,22,4.02,3.71,0.32
+2024,REGION,Hommes,DROM,6,1.10,2.72,-1.62
+2024,REGION,Hommes,Grand Est,43,7.86,8.10,-0.24
+2024,REGION,Hommes,Hauts-de-France,46,8.41,8.37,0.04
+2024,REGION,Hommes,Normandie,13,2.38,4.77,-2.39
+2024,REGION,Hommes,Nouvelle-Aquitaine,43,7.86,9.00,-1.14
+2024,REGION,Hommes,Occitanie,35,6.40,8.89,-2.50
+2024,REGION,Hommes,Pays de la Loire,13,2.38,5.58,-3.20
+2024,REGION,Hommes,Provence-Alpes-Côte d'Azur,31,5.67,7.47,-1.80
+2024,REGION,Hommes,Île-de-France,197,36.01,17.33,18.68
+2024,REGION,Femmes,Auvergne-Rhône-Alpes,15,6.91,11.54,-4.62
+2024,REGION,Femmes,Bourgogne-Franche-Comté,1,0.46,4.01,-3.55
+2024,REGION,Femmes,Bretagne,9,4.15,4.92,-0.78
+2024,REGION,Femmes,Centre-Val-de-Loire,3,1.38,3.69,-2.30
+2024,REGION,Femmes,DROM,3,1.38,2.94,-1.56
+2024,REGION,Femmes,Grand Est,7,3.23,7.93,-4.70
+2024,REGION,Femmes,Hauts-de-France,5,2.30,8.35,-6.04
+2024,REGION,Femmes,Normandie,7,3.23,4.77,-1.54
+2024,REGION,Femmes,Nouvelle-Aquitaine,19,8.76,9.03,-0.28
+2024,REGION,Femmes,Occitanie,15,6.91,8.88,-1.97
+2024,REGION,Femmes,Pays de la Loire,9,4.15,5.46,-1.31
+2024,REGION,Femmes,Provence-Alpes-Côte d'Azur,15,6.91,7.66,-0.75
+2024,REGION,Femmes,Île-de-France,109,50.23,17.35,32.88
+2025,AGE,Ensemble,20-24 ans,81,8.52,7.58,0.93
+2025,AGE,Ensemble,25-29 ans,202,21.24,7.27,13.97
+2025,AGE,Ensemble,30-34 ans,222,23.34,7.90,15.44
+2025,AGE,Ensemble,35-39 ans,177,18.61,8.13,10.48
+2025,AGE,Ensemble,40-44 ans,97,10.20,8.30,1.90
+2025,AGE,Ensemble,45-49 ans,81,8.52,8.13,0.39
+2025,AGE,Ensemble,50-54 ans,51,5.36,8.67,-3.31
+2025,AGE,Ensemble,55-59 ans,29,3.05,8.55,-5.50
+2025,AGE,Ensemble,60 ans ou plus,11,1.16,35.46,-34.30
+2025,AGE,Hommes,20-24 ans,66,11.07,8.11,2.96
+2025,AGE,Hommes,25-29 ans,133,22.32,7.59,14.72
+2025,AGE,Hommes,30-34 ans,133,22.32,8.13,14.18
+2025,AGE,Hommes,35-39 ans,108,18.12,8.29,9.83
+2025,AGE,Hommes,40-44 ans,58,9.73,8.52,1.21
+2025,AGE,Hommes,45-49 ans,47,7.89,8.44,-0.55
+2025,AGE,Hommes,50-54 ans,26,4.36,8.98,-4.62
+2025,AGE,Hommes,55-59 ans,17,2.85,8.78,-5.93
+2025,AGE,Hommes,60 ans ou plus,8,1.34,33.15,-31.80
+2025,AGE,Femmes,20-24 ans,13,4.47,7.10,-2.64
+2025,AGE,Femmes,25-29 ans,57,19.59,6.97,12.61
+2025,AGE,Femmes,30-34 ans,73,25.09,7.69,17.39
+2025,AGE,Femmes,35-39 ans,55,18.90,7.98,10.92
+2025,AGE,Femmes,40-44 ans,37,12.71,8.11,4.61
+2025,AGE,Femmes,45-49 ans,26,8.93,7.84,1.09
+2025,AGE,Femmes,50-54 ans,18,6.19,8.39,-2.21
+2025,AGE,Femmes,55-59 ans,11,3.78,8.35,-4.57
+2025,AGE,Femmes,60 ans ou plus,1,0.34,37.56,-37.21
+2025,REGION,Ensemble,Auvergne-Rhône-Alpes,93,9.78,11.63,-1.85
+2025,REGION,Ensemble,Bourgogne-Franche-Comté,19,2.00,4.05,-2.05
+2025,REGION,Ensemble,Bretagne,30,3.15,4.96,-1.80
+2025,REGION,Ensemble,Centre-Val-de-Loire,35,3.68,3.70,-0.01
+2025,REGION,Ensemble,DROM,16,1.68,2.84,-1.15
+2025,REGION,Ensemble,Grand Est,54,5.68,8.01,-2.33
+2025,REGION,Ensemble,Hauts-de-France,60,6.31,8.36,-2.05
+2025,REGION,Ensemble,Normandie,22,2.31,4.77,-2.46
+2025,REGION,Ensemble,Nouvelle-Aquitaine,51,5.36,9.02,-3.65
+2025,REGION,Ensemble,Occitanie,69,7.26,8.89,-1.63
+2025,REGION,Ensemble,Pays de la Loire,28,2.94,5.52,-2.57
+2025,REGION,Ensemble,Provence-Alpes-Côte d'Azur,83,8.73,7.57,1.16
+2025,REGION,Ensemble,Île-de-France,391,41.11,17.34,23.77
+2025,REGION,Hommes,Auvergne-Rhône-Alpes,66,11.07,11.73,-0.66
+2025,REGION,Hommes,Bourgogne-Franche-Comté,13,2.18,4.10,-1.92
+2025,REGION,Hommes,Bretagne,20,3.36,5.00,-1.64
+2025,REGION,Hommes,Centre-Val-de-Loire,23,3.86,3.71,0.15
+2025,REGION,Hommes,DROM,11,1.85,2.72,-0.87
+2025,REGION,Hommes,Grand Est,34,5.70,8.10,-2.40
+2025,REGION,Hommes,Hauts-de-France,46,7.72,8.37,-0.65
+2025,REGION,Hommes,Normandie,16,2.68,4.77,-2.09
+2025,REGION,Hommes,Nouvelle-Aquitaine,32,5.37,9.00,-3.63
+2025,REGION,Hommes,Occitanie,46,7.72,8.89,-1.18
+2025,REGION,Hommes,Pays de la Loire,18,3.02,5.58,-2.55
+2025,REGION,Hommes,Provence-Alpes-Côte d'Azur,53,8.89,7.47,1.43
+2025,REGION,Hommes,Île-de-France,218,36.58,17.33,19.25
+2025,REGION,Femmes,Auvergne-Rhône-Alpes,23,7.90,11.54,-3.63
+2025,REGION,Femmes,Bourgogne-Franche-Comté,6,2.06,4.01,-1.95
+2025,REGION,Femmes,Bretagne,9,3.09,4.92,-1.83
+2025,REGION,Femmes,Centre-Val-de-Loire,12,4.12,3.69,0.44
+2025,REGION,Femmes,DROM,3,1.03,2.94,-1.91
+2025,REGION,Femmes,Grand Est,13,4.47,7.93,-3.46
+2025,REGION,Femmes,Hauts-de-France,10,3.44,8.35,-4.91
+2025,REGION,Femmes,Normandie,3,1.03,4.77,-3.74
+2025,REGION,Femmes,Nouvelle-Aquitaine,14,4.81,9.03,-4.22
+2025,REGION,Femmes,Occitanie,21,7.22,8.88,-1.66
+2025,REGION,Femmes,Pays de la Loire,9,3.09,5.46,-2.37
+2025,REGION,Femmes,Provence-Alpes-Côte d'Azur,26,8.93,7.66,1.27
+2025,REGION,Femmes,Île-de-France,142,48.80,17.35,31.45
