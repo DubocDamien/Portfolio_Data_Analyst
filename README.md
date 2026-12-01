@@ -12,7 +12,7 @@
 
 > **Positionnement professionnel :** Data Analyst orienté valeur métier, capable de couvrir l'ensemble de la chaîne de valeur de la donnée — de la modélisation SQL conforme RGPD et l'architecture moderne Snowflake/dbt jusqu'à l'audit qualité automatisé (`Pandera`), au pilotage décisionnel Power BI et au déploiement d'applications de Machine Learning (`Scikit-learn`, `Streamlit`). Formé à une posture de consultant, je conçois des livrables reproductibles, documentés et directement actionnables par les équipes métier.
 
-**Contact :** duboc.damien@gmail.com · [LinkedIn](https://www.linkedin.com/in/votre-profil)
+**Contact :** duboc.damien@gmail.com · [LinkedIn][(https://www.linkedin.com/in/damien-duboc-4199b31bb/)
 
 ## Sommaire
 
