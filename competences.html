@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compétences Data Analyst — Damien Duboc</title>
+  <meta name="description" content="Détail complet des 12 compétences Data Analyst de Damien Duboc : Python, Pandera, SQL, MySQL, Snowflake, dbt, RGPD, Power BI, statistiques, Machine Learning, Streamlit et gestion de projet.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navigation principale">
+      <a class="brand" href="index.html">Damien Duboc <span>· Data Analyst</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html#apropos" class="">À propos</a></li>
+        <li><a href="competences.html" class="active">Compétences</a></li>
+        <li><a href="index.html#projets" class="">Projets (12)</a></li>
+        <li><a href="index.html#veille">Veille</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a> / Compétences</div>
+        <h1>Mes compétences Data Analyst en détail</h1>
+        <p class="project-hero-subtitle">
+          Présentation structurée de chacune des compétences techniques et métier développées tout au long de ma formation, reliées directement aux projets concrets qui les démontrent.
+        </p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="index.html#projets">Voir les 12 projets</a>
+          <a class="btn btn-secondary" href="https://github.com/DubocDamien/Portfolio_Data_Analyst" target="_blank" rel="noopener">Dépôt GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+      <div class="skills-group">
+        <h2 class="skills-group-title">1. Préparation, Qualité des données et Programmation Python</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Collecte, nettoyage et agrégation multi-sources</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Croisement de fichiers hétérogènes (CSV, Excel, open data institutionnels), harmonisation d'unités, traitement des doublons, valeurs aberrantes et données manquantes (y compris par imputation statistique), et rédaction de fonctions Python réutilisables.</p>
+              <div class="tag-list"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">OpenPyXL</span><span class="tag">Jupyter</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-04.html">Projet 4 (FAO)</a> · <a href="projets/projet-06.html">Projet 6 (Bottleneck)</a> · <a href="projets/projet-11.html">Projet 11 (Export)</a>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Contrôle qualité automatisé et contrats de données (Data Quality)</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Industrialisation de contrôles qualité pré et post-fusion garantissant l'intégrité des schémas, l'unicité des clés, la validité des règles métier croisées et la génération automatique de rapports d'anomalies Excel compréhensibles par des non-techniciens.</p>
+              <div class="tag-list"><span class="tag">Pandera</span><span class="tag">YData Profiling</span><span class="tag">Python</span><span class="tag">Excel</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-13.html">Projet 13 (Bottleneck IA)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="skills-group">
+        <h2 class="skills-group-title">2. Bases de données, Data Engineering Cloud et RGPD</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Modélisation relationnelle (1-N et 3e Forme Normale)</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Conception de dictionnaires de données, choix de types et contraintes adaptés au réel (clés primaires et étrangères, ENUM, encodage utf8mb4, codes corses 2A/2B), normalisation jusqu'en 3FN et chargement intégral de bases volumineuses.</p>
+              <div class="tag-list"><span class="tag">MySQL</span><span class="tag">MySQL Workbench</span><span class="tag">DDL (CREATE TABLE)</span><span class="tag">3FN</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-03.html">Projet 3 (dbcontrats)</a> · <a href="projets/projet-05.html">Projet 5 (Laplace Immo)</a>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Requêtage SQL analytique avancé</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Écriture de requêtes complexes pour répondre à des questions métier précises : jointures jusqu'à 5 tables, agrégations et filtrages (GROUP BY, HAVING), logique conditionnelle (CASE WHEN), CTE (WITH), fonctions de fenêtrage (SUM/RANK OVER) et tables temporaires.</p>
+              <div class="tag-list"><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">CTE</span><span class="tag">Window Functions</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-03.html">Projet 3 (dbcontrats)</a> · <a href="projets/projet-05.html">Projet 5 (Laplace Immo)</a>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Architecture Modern Data Stack (Snowflake & dbt)</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Développement de pipelines SQL reproductibles dans le cloud structurés en 4 couches (Sources, Staging, Intermediate, Mart), dépivotage UNPIVOT, gestion de seeds de correspondance, documentation YAML, lineage et tests qualité automatisés (not_null, unique).</p>
+              <div class="tag-list"><span class="tag">Snowflake</span><span class="tag">dbt</span><span class="tag">UNPIVOT SQL</span><span class="tag">Git</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-08.html">Projet 8 (OpenClassrooms / INSEE)</a>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Conformité RGPD, anonymisation et sécurité des données</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Application concrète du principe de minimisation : suppression des identifiants nominatifs (noms et prénoms), vérification d'absence de données sensibles résiduelles, cadrage des durées de conservation et exécution 100 % locale sur données sensibles.</p>
+              <div class="tag-list"><span class="tag">RGPD</span><span class="tag">Anonymisation</span><span class="tag">Audit PII</span><span class="tag">Exécution locale</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-05.html">Projet 5 (Laplace Immo)</a> · <a href="projets/projet-08.html">Projet 8 (dbt)</a> · <a href="projets/projet-13.html">Projet 13 (Pandera)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="skills-group">
+        <h2 class="skills-group-title">3. Business Intelligence, Data Visualisation et Storytelling</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Tableaux de bord interactifs et modélisation Power BI</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Cadrage par Blueprint fonctionnel, transformations traçables sous Power Query, modélisation relationnelle en étoile, mesures DAX, cartes géographiques, scores composites de priorisation, visuels personnalisés (Gantt) et ergonomie utilisateur.</p>
+              <div class="tag-list"><span class="tag">Power BI Desktop</span><span class="tag">Power Query</span><span class="tag">DAX</span><span class="tag">Gantt</span><span class="tag">Blueprint</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-07.html">Projet 7 (Pilotage BI)</a> · <a href="projets/projet-10.html">Projet 10 (DWFA)</a>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Data Visualisation et restitution décisionnelle (COMEX)</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Choix de graphiques adaptés aux questions métier et aux bonnes pratiques de lisibilité (boxplots, scatter plots, barres empilées, heatmaps, graphiques interactifs) et structuration de récits chiffrés orientés recommandations.</p>
+              <div class="tag-list"><span class="tag">Plotly</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Excel (TCD)</span><span class="tag">PowerPoint</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-02.html">Projet 2 (Le Grand Marché)</a> · <a href="projets/projet-04.html">Projet 4 (FAO)</a> · <a href="projets/projet-10.html">Projet 10 (DWFA)</a> · <a href="projets/projet-11.html">Projet 11 (Export)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="skills-group">
+        <h2 class="skills-group-title">4. Statistiques appliquées et Machine Learning</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Statistiques inférentielles et séries temporelles</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Analyse de tendances et moyennes mobiles, détection d'outliers (Z-score vs IQR), mesure de concentration commerciale (Pareto, courbe de Lorenz, Gini) et tests statistiques adaptés à la non-normalité (Chi² / V de Cramér, Spearman, Kruskal-Wallis et taille d'effet η²).</p>
+              <div class="tag-list"><span class="tag">SciPy</span><span class="tag">Statsmodels</span><span class="tag">Pandas</span><span class="tag">NumPy</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-06.html">Projet 6 (Bottleneck)</a> · <a href="projets/projet-09.html">Projet 9 (Lapage)</a>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Machine Learning non supervisé et réduction de dimension</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Standardisation des variables, Analyse en Composantes Principales (ACP) et interprétation par cercle des corrélations, segmentation par CAH (Ward), K-Means et benchmark face à DBSCAN à l'aide des scores de Silhouette et Davies-Bouldin.</p>
+              <div class="tag-list"><span class="tag">Scikit-learn</span><span class="tag">SciPy</span><span class="tag">ACP</span><span class="tag">K-Means</span><span class="tag">CAH Ward</span><span class="tag">DBSCAN</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-11.html">Projet 11 (La Poule qui Chante)</a> · <a href="projets/projet-13.html">Projet 13 (Bottleneck IA)</a>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Machine Learning supervisé et déploiement d'application web</h3>
+                <span class="level-badge">Autonome</span>
+              </div>
+              <p>Imputation par régression linéaire, benchmark rigoureux de classifieurs (KNN, Random Forest, Régression Logistique) arbitré sur le risque métier (spécificité, faux positifs, ROC AUC), sérialisation de pipeline et mise en ligne d'une interface web utilisable par le métier.</p>
+              <div class="tag-list"><span class="tag">Scikit-learn</span><span class="tag">Régression Logistique</span><span class="tag">Random Forest</span><span class="tag">Joblib</span><span class="tag">Streamlit</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-12.html">Projet 12 (ONCFM)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="skills-group">
+        <h2 class="skills-group-title">5. Pilotage de projet Data, Veille et Posture Consultant</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div>
+              <div class="skill-header">
+                <h3>Cadrage, gestion de projet, veille critique et accompagnement métier</h3>
+                <span class="level-badge">Opérationnel</span>
+              </div>
+              <p>Formalisation de cahiers des charges fonctionnels, découpage en lots/backlog, suivi Kanban, gestion des risques, veille technologique comparative documentée, reproductibilité technique (Git, venv, requirements.txt) et création d'ateliers d'acculturation pour les équipes métier.</p>
+              <div class="tag-list"><span class="tag">Cahier des charges</span><span class="tag">Kanban</span><span class="tag">Registre des risques</span><span class="tag">Git</span><span class="tag">venv</span><span class="tag">Veille IA</span></div>
+            </div>
+            <div class="skill-proofs">
+              <strong>Preuves projets :</strong> <a href="projets/projet-10.html">Projet 10 (Blueprint DWFA)</a> · <a href="projets/projet-12.html">Projet 12 (App ONCFM)</a> · <a href="projets/projet-13.html">Projet 13 (Pilotage IA)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Synthèse de maîtrise sur le référentiel Data Analyst</h2>
+        <p class="section-subtitle">
+          Vue d'ensemble des 5 grands piliers du métier couverts à 100 % par des réalisations concrètes.
+        </p>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Pilier du référentiel</th>
+                <th>Niveau atteint</th>
+                <th>Projets preuves associés</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bases de données, Cloud, SQL &amp; RGPD</strong></td>
+                <td><strong>Autonome</strong> — Modélisation 1-N et 3FN, SQL avancé, Snowflake/dbt, anonymisation RGPD</td>
+                <td><a href="projets/projet-03.html">Projet 3</a> · <a href="projets/projet-05.html">Projet 5</a> · <a href="projets/projet-08.html">Projet 8</a></td>
+              </tr>
+              <tr>
+                <td><strong>Préparation, Agrégation &amp; Data Quality</strong></td>
+                <td><strong>Autonome</strong> — Nettoyage multi-sources Python, imputation statistique, contrats Pandera pré/post-fusion</td>
+                <td><a href="projets/projet-04.html">Projet 4</a> · <a href="projets/projet-06.html">Projet 6</a> · <a href="projets/projet-12.html">Projet 12</a> · <a href="projets/projet-13.html">Projet 13</a></td>
+              </tr>
+              <tr>
+                <td><strong>Business Intelligence &amp; DataViz</strong></td>
+                <td><strong>Autonome</strong> — Blueprint, Power Query, DAX, dashboards multi-échelles, Gantt, restitutions COMEX</td>
+                <td><a href="projets/projet-02.html">Projet 2</a> · <a href="projets/projet-07.html">Projet 7</a> · <a href="projets/projet-10.html">Projet 10</a></td>
+              </tr>
+              <tr>
+                <td><strong>Statistiques avancées &amp; Machine Learning</strong></td>
+                <td><strong>Autonome</strong> — Séries temporelles, tests non paramétriques, ACP, clustering, classification supervisée, Streamlit</td>
+                <td><a href="projets/projet-09.html">Projet 9</a> · <a href="projets/projet-11.html">Projet 11</a> · <a href="projets/projet-12.html">Projet 12</a> · <a href="projets/projet-13.html">Projet 13</a></td>
+              </tr>
+              <tr>
+                <td><strong>Pilotage, Veille &amp; Posture Consultant</strong></td>
+                <td><strong>Opérationnel</strong> — Cahier des charges, Kanban, registre des risques, veille comparative, formation métier</td>
+                <td><a href="projets/projet-10.html">Projet 10</a> · <a href="projets/projet-11.html">Projet 11</a> · <a href="projets/projet-12.html">Projet 12</a> · <a href="projets/projet-13.html">Projet 13</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Damien Duboc — Portfolio Data Analyst · Hébergé sur GitHub Pages · <a href="https://github.com/DubocDamien/Portfolio_Data_Analyst" target="_blank" rel="noopener">Dépôt GitHub</a> · <a href="https://www.linkedin.com/in/damien-duboc-4199b31bb/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </footer>
+</body>
+</html>

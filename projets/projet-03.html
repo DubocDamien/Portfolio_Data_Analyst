@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet 03 — Requêtez une base de données avec SQL | Damien Duboc</title>
+  <meta name="description" content="Projet 3 du portfolio Data Analyst de Damien Duboc : Base dbcontrats — Modélisation relationnelle et exploitation MySQL (Assurance habitation).">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navigation principale">
+      <a class="brand" href="../index.html">Damien Duboc <span>· Data Analyst</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html#apropos" class="">À propos</a></li>
+        <li><a href="../competences.html" class="">Compétences</a></li>
+        <li><a href="../index.html#projets" class="active">Projets (12)</a></li>
+        <li><a href="../index.html#veille">Veille</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">Accueil</a> / <a href="../index.html#projets">Projets</a> / Projet 03
+        </div>
+        <span class="hero-badge">Projet 03 · Bases de données relationnelles & SQL</span>
+        <h1>Requêtez une base de données avec SQL</h1>
+        <p class="project-hero-subtitle">Base dbcontrats — Modélisation relationnelle et exploitation MySQL (Assurance habitation)</p>
+        <div class="tag-list"><span class="tag">MySQL</span><span class="tag">MySQL Workbench</span><span class="tag">SQL (DDL & DQL)</span><span class="tag">Modélisation 1-N</span></div>
+        <div class="btn-group" style="margin-top: 1.25rem;">
+          <a class="btn btn-primary" href="https://github.com/DubocDamien/Portfolio_Data_Analyst/tree/main/Projet_3_Requetez_une_base_de_donn%C3%A9es_avec_SQL" target="_blank" rel="noopener">Voir les livrables sur GitHub ↗</a>
+          <a class="btn btn-secondary" href="../index.html#projets">← Retour aux 12 projets</a>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-value">30 335</div>
+            <div class="kpi-label">Contrats d'assurance chargés</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">38 916</div>
+            <div class="kpi-label">Communes dans le référentiel</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">12 requêtes</div>
+            <div class="kpi-label">Analyses SQL d'exploitation métier</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">19,33 €/mois</div>
+            <div class="kpi-label">Cotisation mensuelle moyenne</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-content">
+      <div class="container">
+        <article class="case-block">
+          <h2>1. Contexte et besoin métier</h2>
+          <p>Concevoir une base de données relationnelle normalisée (<code>dbcontrats</code>) pour centraliser un portefeuille de contrats d'assurance habitation et leur référentiel géographique, puis répondre par requêtes SQL aux questions d'exploitation métier.</p>
+        </article>
+
+        <article class="case-block">
+          <h2>2. Données (sources, qualité, périmètre)</h2>
+          <p>Deux fichiers CSV structurés : <code>CONTRAT.CSV</code> (30 335 contrats) et <code>REGION.CSV</code> (38 916 communes françaises), reliés par la clé géographique composite <code>Code_dep_code_commune</code>.</p>
+        </article>
+
+        <article class="case-block">
+          <h2>3. Démarche et outils mobilisés</h2>
+          <ul class="case-list">
+          <li>Rédaction d'un <strong>dictionnaire de données</strong> complet et conception d'un schéma relationnel normalisé de cardinalité 1-N.</li>
+          <li>Typage rigoureux adapté aux cas réels : contraintes <code>ENUM</code> pour encadrer les catégories métier, <code>VARCHAR</code> pour gérer les codes départementaux corses (<code>2A</code>, <code>2B</code>) et les tranches de valeurs déclarées, moteur <code>InnoDB</code> et encodage <code>utf8mb4_unicode_ci</code>.</li>
+          <li>Exécution du code DDL (<code>CREATE TABLE</code>, <code>PRIMARY KEY</code>, <code>FOREIGN KEY</code>), chargement intégral des 69 251 lignes sous <strong>MySQL Workbench</strong> et écriture de 12 requêtes SQL (<code>INNER JOIN</code>, <code>GROUP BY</code>, <code>HAVING</code>, <code>AVG</code>, <code>ROUND</code>, <code>ORDER BY</code>, <code>LIMIT</code> et <code>CASE WHEN</code> unifiant les arrondissements parisiens).</li>
+          <li>Formalisation d'un dossier technique et d'une présentation méthodologique structurée.</li>
+          </ul>
+        </article>
+
+        <article class="case-block">
+          <h2>4. Résultats, impact et recommandations</h2>
+          <ul class="case-list">
+          <li><strong>Base opérationnelle et documentée :</strong> 100 % des contrats et communes intégrés avec intégrité référentielle vérifiée.</li>
+          <li><strong>Indicateurs clés extraits :</strong> 25 620 contrats en résidence principale, cotisation moyenne de <strong>19,33 €/mois</strong> (36,40 € à Paris, 1er département), surface moyenne de <strong>52 m²</strong> à Paris et 589 formules Intégral en Pays de la Loire.</li>
+          <li><strong>Consolidation territoriale :</strong> 4 821 contrats consolidés sur Paris et 14 177 en Île-de-France, première région du portefeuille.</li>
+          </ul>
+        </article>
+
+        <article class="case-block">
+          <h2>5. Limites et prochaines pistes</h2>
+          <p>Le stockage des capitaux assurés sous forme de tranches texte ne permet pas de calcul mathématique exact, et les colonnes <code>ENUM</code> nécessitent une évolution de schéma en cas d'ajout de modalité. Prochaines pistes : externaliser les référentiels en tables dédiées et ajouter des index sur les filtres récurrents.</p>
+        </article>
+
+        <nav class="project-nav" aria-label="Navigation entre les projets">
+          <a class="btn btn-secondary" href="projet-02.html">← Projet 02</a>
+          <a class="btn btn-secondary" href="../index.html#projets">Sommaire des projets</a>
+          <a class="btn btn-secondary" href="projet-04.html">Projet 04 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Damien Duboc — Portfolio Data Analyst · Hébergé sur GitHub Pages · <a href="https://github.com/DubocDamien/Portfolio_Data_Analyst" target="_blank" rel="noopener">Dépôt GitHub</a> · <a href="https://www.linkedin.com/in/damien-duboc-4199b31bb/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </footer>
+</body>
+</html>

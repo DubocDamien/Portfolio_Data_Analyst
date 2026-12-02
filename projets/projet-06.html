@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet 06 — Optimisez la gestion des données d'une boutique avec Python | Damien Duboc</title>
+  <meta name="description" content="Projet 6 du portfolio Data Analyst de Damien Duboc : Bottleneck — Nettoyage multi-sources, détection d'outliers et analyse e-commerce.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navigation principale">
+      <a class="brand" href="../index.html">Damien Duboc <span>· Data Analyst</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html#apropos" class="">À propos</a></li>
+        <li><a href="../competences.html" class="">Compétences</a></li>
+        <li><a href="../index.html#projets" class="active">Projets (12)</a></li>
+        <li><a href="../index.html#veille">Veille</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">Accueil</a> / <a href="../index.html#projets">Projets</a> / Projet 06
+        </div>
+        <span class="hero-badge">Projet 06 · Nettoyage de données & Analyse e-commerce</span>
+        <h1>Optimisez la gestion des données d'une boutique avec Python</h1>
+        <p class="project-hero-subtitle">Bottleneck — Nettoyage multi-sources, détection d'outliers et analyse e-commerce</p>
+        <div class="tag-list"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Plotly</span><span class="tag">Seaborn</span><span class="tag">Matplotlib</span><span class="tag">OpenPyXL</span></div>
+        <div class="btn-group" style="margin-top: 1.25rem;">
+          <a class="btn btn-primary" href="https://github.com/DubocDamien/Portfolio_Data_Analyst/tree/main/Projet_6_Optimisez_la_gestion_des_donn%C3%A9es_d%27une_boutique_avec_R_ou_Python" target="_blank" rel="noopener">Voir les livrables sur GitHub ↗</a>
+          <a class="btn btn-secondary" href="../index.html#projets">← Retour aux 12 projets</a>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-value">143 680 €</div>
+            <div class="kpi-label">Chiffre d'affaires web consolidé</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">300 k€</div>
+            <div class="kpi-label">Stock immobilisé valorisé (18 000 bout.)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">61,3 %</div>
+            <div class="kpi-label">Taux de marge moyen du catalogue</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">12 types</div>
+            <div class="kpi-label">Anomalies détectées et corrigées</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-content">
+      <div class="container">
+        <article class="case-block">
+          <h2>1. Contexte et besoin métier</h2>
+          <p>Réconcilier les exports ERP et e-commerce d'un négociant en vins et spiritueux (<em>Bottleneck</em>) afin de calculer avec exactitude le chiffre d'affaires web, auditer les stocks et les marges, et détecter les tarifs atypiques.</p>
+        </article>
+
+        <article class="case-block">
+          <h2>2. Données (sources, qualité, périmètre)</h2>
+          <p>Trois exports Excel hétérogènes : <code>erp.xlsx</code> (825 lignes), <code>web.xlsx</code> (1 513 lignes) et <code>liaison.xlsx</code> (825 lignes), comportant 12 catégories d'anomalies (85 lignes sans SKU, doublons <code>attachment</code>, prix et stocks négatifs, incohérences statut/stock, articles vendus à perte).</p>
+        </article>
+
+        <article class="case-block">
+          <h2>3. Démarche et outils mobilisés</h2>
+          <ul class="case-list">
+          <li>Développement de fonctions Python réutilisables (<code>Top_ou_flop</code>, <code>Pareto</code>, <code>Courbe_de_Lorenz</code>, <code>Heatmap_Spearman</code>, <code>Stats_groupées</code>) pour standardiser l'exploration.</li>
+          <li>Nettoyage rigoureux de chacune des 12 catégories d'anomalies, rapprochement des trois tables et contrôle des articles sans correspondance.</li>
+          <li>Détection comparative des valeurs atypiques de prix par <strong>Z-score</strong> (Z &gt; 3) face à la méthode <strong>interquartile (IQR)</strong>.</li>
+          <li>Analyse complète des ventes (Pareto, Lorenz), de la valorisation des stocks, des marges par catégorie et des corrélations de Spearman, puis export consolidé vers Excel.</li>
+          </ul>
+        </article>
+
+        <article class="case-block">
+          <h2>4. Résultats, impact et recommandations</h2>
+          <ul class="case-list">
+          <li><strong>Audit prix (Z-score vs IQR) :</strong> 17 articles détectés au Z-score (seuil 112,22 €) contre 36 via IQR (seuil 83,10 €), validés comme grands crus et spiritueux haut de gamme cohérents.</li>
+          <li><strong>Performance et rentabilité :</strong> <strong>143 680 €</strong> de CA web sur un catalogue équilibré (63,1 % des références font 80 % du CA) et une marge moyenne solide de <strong>61,3 %</strong> (jusqu'à 91,4 % sur le cognac, contre ~40 % sur les champagnes).</li>
+          <li><strong>Alertes stocks et corrélations :</strong> 300 k€ immobilisés, 22 références vendues en rupture, 6 surstocks critiques et fortes corrélations de Spearman (stock/rotation = 0,80 ; ventes/prix = -0,70).</li>
+          </ul>
+        </article>
+
+        <article class="case-block">
+          <h2>5. Limites et prochaines pistes</h2>
+          <p>Ce socle analytique initial reposait sur des contrôles exploratoires manuels dans le notebook ; cette limite a été entièrement levée dans le <a href='projet-13.html'>Projet 13</a> grâce aux contrats Pandera et au clustering K-Means.</p>
+        </article>
+
+        <nav class="project-nav" aria-label="Navigation entre les projets">
+          <a class="btn btn-secondary" href="projet-05.html">← Projet 05</a>
+          <a class="btn btn-secondary" href="../index.html#projets">Sommaire des projets</a>
+          <a class="btn btn-secondary" href="projet-07.html">Projet 07 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Damien Duboc — Portfolio Data Analyst · Hébergé sur GitHub Pages · <a href="https://github.com/DubocDamien/Portfolio_Data_Analyst" target="_blank" rel="noopener">Dépôt GitHub</a> · <a href="https://www.linkedin.com/in/damien-duboc-4199b31bb/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </footer>
+</body>
+</html>

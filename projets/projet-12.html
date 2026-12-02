@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet 12 — Détectez des faux billets avec Python | Damien Duboc</title>
+  <meta name="description" content="Projet 12 du portfolio Data Analyst de Damien Duboc : ONCFM — Benchmark Machine Learning supervisé et déploiement web Streamlit.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navigation principale">
+      <a class="brand" href="../index.html">Damien Duboc <span>· Data Analyst</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html#apropos" class="">À propos</a></li>
+        <li><a href="../competences.html" class="">Compétences</a></li>
+        <li><a href="../index.html#projets" class="active">Projets (12)</a></li>
+        <li><a href="../index.html#veille">Veille</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">Accueil</a> / <a href="../index.html#projets">Projets</a> / Projet 12
+        </div>
+        <span class="hero-badge">Projet 12 · Machine Learning supervisé & Déploiement</span>
+        <h1>Détectez des faux billets avec Python</h1>
+        <p class="project-hero-subtitle">ONCFM — Benchmark Machine Learning supervisé et déploiement web Streamlit</p>
+        <div class="tag-list"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Régression Logistique</span><span class="tag">Random Forest</span><span class="tag">KNN</span><span class="tag">Joblib</span><span class="tag">Streamlit</span></div>
+        <div class="btn-group" style="margin-top: 1.25rem;">
+          <a class="btn btn-primary" href="https://github.com/DubocDamien/Portfolio_Data_Analyst/tree/main/Projet_12_D%C3%A9tectez_des_faux_billets_avec_Python" target="_blank" rel="noopener">Voir les livrables sur GitHub ↗</a>
+          <a class="btn btn-secondary" href="../index.html#projets">← Retour aux 12 projets</a>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-value">1 500</div>
+            <div class="kpi-label">Billets analysés (6 mesures scanner)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">99,0 %</div>
+            <div class="kpi-label">Précision globale sur jeu de test (297/300)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">98,0 %</div>
+            <div class="kpi-label">Spécificité (seulement 2 faux positifs)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">0,9995</div>
+            <div class="kpi-label">Score ROC AUC du modèle retenu</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-content">
+      <div class="container">
+        <article class="case-block">
+          <h2>1. Contexte et besoin métier</h2>
+          <p>Concevoir et industrialiser un outil automatisé capable de distinguer vrais et faux billets à partir de 6 mesures géométriques prises au scanner, en répondant à la priorité métier absolue de l'ONCFM : minimiser les <strong>faux positifs</strong> (faux billets validés à tort comme authentiques).</p>
+        </article>
+
+        <article class="case-block">
+          <h2>2. Données (sources, qualité, périmètre)</h2>
+          <p>Jeu de données <code>billets.csv</code> de <strong>1 500 billets</strong> (1 000 authentiques, 500 faux, 0 doublon) décrits par 6 dimensions (<code>diagonal</code>, <code>height_left</code>, <code>height_right</code>, <code>margin_low</code>, <code>margin_up</code>, <code>length</code>), présentant 37 valeurs manquantes (2,47 %) uniquement sur <code>margin_low</code>.</p>
+        </article>
+
+        <article class="case-block">
+          <h2>3. Démarche et outils mobilisés</h2>
+          <ul class="case-list">
+          <li>Exploration mettant en évidence le pouvoir discriminant de <code>length</code> et <code>margin_low</code>, suivie d'une <strong>imputation par régression linéaire multiple</strong> entraînée sur les 5 autres mesures (<code>length</code> expliquant à elle seule R² = 44,5 %).</li>
+          <li>Séparation 80/20 (1 200 entraînement / 300 test), standardisation (<code>StandardScaler</code>) et mise en compétition de 4 modèles : <strong>K-Means</strong> (k = 2), <strong>KNN</strong> (k = 5), <strong>Random Forest</strong> (100 arbres) et <strong>Régression Logistique</strong>.</li>
+          <li>Packaging du modèle gagnant dans un pipeline Scikit-learn sérialisé (<code>Joblib</code>) et déploiement dans une <strong>application web Streamlit</strong> (glisser-déposer CSV, probabilités calibrées, export des prédictions).</li>
+          </ul>
+        </article>
+
+        <article class="case-block">
+          <h2>4. Résultats, impact et recommandations</h2>
+          <ul class="case-list">
+          <li><strong>Modèle gagnant indiscutable :</strong> la <strong>Régression Logistique</strong> surclasse Random Forest et KNN (98,33 %) ainsi que K-Means (18 erreurs en zone frontière) avec <strong>99,0 % de réussite</strong>, <strong>98 % de spécificité</strong> (2 faux positifs, 1 faux négatif) et un <strong>ROC AUC de 0,9995</strong>.</li>
+          <li><strong>Mise en production immédiate :</strong> l'application Streamlit offre aux opérateurs non techniques un outil léger, rapide, explicable et utilisable sans aucune ligne de code.</li>
+          </ul>
+        </article>
+
+        <article class="case-block">
+          <h2>5. Limites et prochaines pistes</h2>
+          <p>Le pipeline sérialisé attend des fichiers complets en entrée. Prochaines pistes : intégrer un <code>IterativeImputer</code> directement dans le pipeline, relever légèrement le seuil de décision au-dessus de 0,5 pour tendre vers zéro faux positif et monitorer la dérive face aux nouvelles contrefaçons.</p>
+        </article>
+
+        <nav class="project-nav" aria-label="Navigation entre les projets">
+          <a class="btn btn-secondary" href="projet-11.html">← Projet 11</a>
+          <a class="btn btn-secondary" href="../index.html#projets">Sommaire des projets</a>
+          <a class="btn btn-secondary" href="projet-13.html">Projet 13 →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Damien Duboc — Portfolio Data Analyst · Hébergé sur GitHub Pages · <a href="https://github.com/DubocDamien/Portfolio_Data_Analyst" target="_blank" rel="noopener">Dépôt GitHub</a> · <a href="https://www.linkedin.com/in/damien-duboc-4199b31bb/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </footer>
+</body>
+</html>
